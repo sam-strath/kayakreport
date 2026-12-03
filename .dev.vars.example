@@ -1,0 +1,19 @@
+# Copy to .dev.vars for local wrangler dev, or set via `npx wrangler secret put <NAME>` in production
+
+# Optional: Restrict registration to family/club members knowing this code
+# CLUB_INVITE_CODE=mull-paddlers
+
+# Public URL included in SMS / Email / Ntfy links
+PUBLIC_BASE_URL=http://localhost:8787
+
+# Optional: Twilio SMS (for urgent +30m overdue SMS & SOS alerts)
+# TWILIO_ACCOUNT_SID=ACxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+# TWILIO_AUTH_TOKEN=xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+# TWILIO_FROM_NUMBER=+447xxxxxxxxx
+
+# Optional: Resend Email (for quiet start/return emails + Coastguard briefing card)
+# RESEND_API_KEY=re_xxxxxxxxxxxxxxxxxxxxxxxx
+# RESEND_FROM_EMAIL="Mull PaddleSafe <alerts@yourdomain.co.uk>"
+
+# Optional: Telegram Bot Token
+# TELEGRAM_BOT_TOKEN=123456789:ABCdefGHIjklMNOpqrSTUvwxYZ

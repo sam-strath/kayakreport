@@ -1,0 +1,41 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "kayakreport",
+  "main": "worker/index.ts",
+  "compatibility_date": "2025-02-04",
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "not_found_handling": "single-page-application"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "kayakreport-db",
+      "database_id": "f0dd49cf-adb1-40e4-8d3c-88a4b536d3bb",
+      "migrations_dir": "migrations"
+    }
+  ],
+  "durable_objects": {
+    "bindings": [
+      {
+        "name": "TRIP_MONITOR",
+        "class_name": "TripMonitorDO"
+      }
+    ]
+  },
+  "migrations": [
+    {
+      "tag": "v1",
+      "new_sqlite_classes": ["TripMonitorDO"]
+    }
+  ],
+  "triggers": {
+    "crons": ["*/5 * * * *"]
+  },
+  "vars": {
+    "APP_NAME": "Mull PaddleSafe",
+    "OVERDUE_GRACE_MINUTES": "30",
+    "PUBLIC_BASE_URL": "https://kayakreport.samlloyd-strath.workers.dev"
+  }
+}

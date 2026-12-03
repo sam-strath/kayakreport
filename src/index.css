@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@layer base {
+  html, body {
+    min-height: 100%;
+    padding-top: env(safe-area-inset-top);
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+}
+
+/* Ensure Leaflet map tiles and controls look crisp in dark marine UI */
+.leaflet-container {
+  font-family: inherit;
+  background: #0c4a6e;
+}
